@@ -1,0 +1,5 @@
+.env
+places.json
+data/
+node_modules/
+*.log
